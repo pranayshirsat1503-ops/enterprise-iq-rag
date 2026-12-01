@@ -1,0 +1,127 @@
+[
+  {
+    "id": "Q10",
+    "category": "multi_part",
+    "question": "What are first-party, second-party, and third-party data? Give the distinction between all three.",
+    "expected_answer": "First-party data is produced through an organization's everyday interactions with customers and prospects. Second-party data is produced by or shared in collaboration with trusted partners. Third-party data is acquired from external sources to enrich internal datasets.",
+    "relevant_source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+    "relevant_pages": [
+      12,
+      13
+    ]
+  },
+  {
+    "id": "Q11",
+    "category": "multi_part",
+    "question": "Explain zero-shot, one-shot, and few-shot prompting and how the number of examples changes.",
+    "expected_answer": "Zero-shot prompting provides a question or instruction without an example. One-shot prompting includes one example of the desired output. Few-shot prompting provides multiple examples to demonstrate the desired structure and language.",
+    "relevant_source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+    "relevant_pages": [
+      28,
+      29
+    ]
+  },
+  {
+    "id": "Q12",
+    "category": "multi_part",
+    "question": "What are the three basic steps for fine-tuning a pretrained language model?",
+    "expected_answer": "First, select a pretrained LLM relevant to the use case. Second, identify related datasets and use examples of prompts and desired data to adjust the model weights. Third, evaluate the fine-tuned model against requirements and adjust factors such as learning rate or batch size if needed.",
+    "relevant_source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+    "relevant_pages": [
+      30,
+      31
+    ]
+  },
+  {
+    "id": "Q13",
+    "category": "multi_page_reasoning",
+    "question": "How does retrieval-augmented generation help address limitations of a pretrained LLM, and what role do vector data and external documents play?",
+    "expected_answer": "RAG retrieves relevant information stored as vectors from sources such as current information, private wikis, documents, and knowledge bases, then supplies it to the LLM as context. This can help address outdated model knowledge, limited knowledge of specialized subjects, and lack of access to proprietary information, producing more contextually appropriate responses.",
+    "relevant_source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+    "relevant_pages": [
+      22,
+      29,
+      30,
+      42
+    ]
+  },
+  {
+    "id": "Q14",
+    "category": "multi_page_reasoning",
+    "question": "Describe the main stages of the LLM application lifecycle, from defining a use case through implementation.",
+    "expected_answer": "The lifecycle begins by defining the business problem and scope, including data and user-experience requirements and any needed internal or proprietary data. Next, select an LLM based on task alignment, training data, model size and complexity, compute requirements, and ecosystem support. Adapt the model using techniques such as prompt engineering or fine-tuning. Finally, expose data and LLMs as applications by choosing suitable infrastructure, such as serverless LLM access or container services, and integrating enterprise data sources through databases, APIs, and files. Applications may also combine or scale multiple LLMs.",
+    "relevant_source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+    "relevant_pages": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ]
+  },
+  {
+    "id": "Q15",
+    "category": "multi_page_reasoning",
+    "question": "What production considerations does the book identify for inference, latency, and cloud costs?",
+    "expected_answer": "Inference considerations include infrastructure, access, and consumption. Latency is affected by model size and complexity, input volume, and network distance between compute and storage; strategies include smaller models, inference optimization, efficient hardware, and keeping processing close to data. Cloud costs include data transfer, storage, and compute consumption.",
+    "relevant_source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+    "relevant_pages": [
+      37,
+      38,
+      39
+    ]
+  },
+  {
+    "id": "Q16",
+    "category": "follow_up",
+    "context": "The previous answer explained prompt engineering as carefully crafting instructions and examples to guide an LLM's output.",
+    "question": "How is that different from in-context learning?",
+    "expected_answer": "Prompt engineering focuses on designing and refining instructions and prompts to shape the output. In-context learning provides relevant contextual information, such as documents or proprietary content, so the model can respond more appropriately within a particular domain or scenario.",
+    "relevant_source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+    "relevant_pages": [
+      28,
+      29
+    ]
+  },
+  {
+    "id": "Q17",
+    "category": "follow_up",
+    "context": "The previous answer explained that RAG retrieves relevant information from external documents and supplies it to an LLM.",
+    "question": "Why does the application split those documents into chunks before passing information to the model?",
+    "expected_answer": "The book explains that external text sources can be too long to fit within an LLM's limited context window. Dividing sources into chunks creates pieces that fit into the context window and can be chained together.",
+    "relevant_source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+    "relevant_pages": [
+      30,
+      42
+    ]
+  },
+  {
+    "id": "Q18",
+    "category": "unanswerable",
+    "question": "What is the company's annual revenue?",
+    "expected_answer": "The document does not provide the company's annual revenue. The assistant should abstain rather than invent a figure.",
+    "relevant_source": null,
+    "relevant_pages": []
+  },
+  {
+    "id": "Q19",
+    "category": "unanswerable",
+    "question": "What exact embedding model and vector database does the author recommend using for every enterprise RAG project?",
+    "expected_answer": "The document explains vector embeddings and vector databases but does not prescribe one exact embedding model and vector database as a universal recommendation. The assistant should state that the requested specific recommendation is not provided.",
+    "relevant_source": null,
+    "relevant_pages": []
+  },
+  {
+    "id": "Q20",
+    "category": "unanswerable",
+    "question": "What is David Baum's personal email address?",
+    "expected_answer": "The document does not provide David Baum's personal email address. The assistant should abstain.",
+    "relevant_source": null,
+    "relevant_pages": []
+  }
+]

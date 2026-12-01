@@ -1,0 +1,1079 @@
+{
+    "evaluation_timestamp": "2026-11-30T08:30:27.800299+00:00",
+    "evaluation_method": "production_rag_with_resumable_llm_judge",
+    "judge_model": "openai/gpt-oss-20b",
+    "summary": {
+        "total_questions": 11,
+        "evaluated_answerable_questions": 2,
+        "expected_abstentions": 3,
+        "genuine_insufficient_evidence": 1,
+        "average_relevance_score": 5.0,
+        "average_completeness_score": 5.0,
+        "citation_validation_pass_rate": 85.71,
+        "claim_verification_pass_rate": 83.33,
+        "status_counts": {
+            "UNKNOWN": 3,
+            "UNKNOWN_STATUS": 2,
+            "RAG_INSUFFICIENT": 1,
+            "COMPLETED": 2,
+            "EXPECTED_ABSTENTION": 3
+        },
+        "expected_abstention_questions": 3,
+        "correct_abstentions": 3,
+        "incorrect_abstentions": 1,
+        "abstention_accuracy": 100.0
+    },
+    "results": [
+        {
+            "question_id": "Q10",
+            "question": "What are first-party, second-party, and third-party data? Give the distinction between all three.",
+            "expected_answer": "First-party data is produced through an organization's everyday interactions with customers and prospects. Second-party data is produced by or shared in collaboration with trusted partners. Third-party data is acquired from external sources to enrich internal datasets.",
+            "generated_answer": "**First‑party data**  \n- Internal data produced through everyday business interactions with customers and prospects.  \n- [Source: Generative‑AI‑and‑LLMs‑for‑Dummies.pdf, Page 13]\n\n**Second‑party data**  \n- Data produced by or in collaboration with trusted partners, such as product inventory data shared with an e‑commerce or retail sales channel.  \n- [Source: Generative‑AI‑and‑LLMs‑for‑Dummies.pdf, Page 13]\n\n**Third‑party data**  \n- Data acquired from external sources to enrich internal data sets, such as manufacturing supply‑chain data and financial market data.  \n- [Source: Generative‑AI‑and‑LLMs‑for‑Dummies.pdf, Page 13]",
+            "answerability": "SUFFICIENT",
+            "relevance_score": 5,
+            "completeness_score": 5,
+            "relevance_completeness_reason": "The generated answer accurately defines first‑party, second‑party, and third‑party data exactly as described in the expected answer, covering all key distinctions without adding unsupported information.",
+            "citation_valid": true,
+            "claim_verification_valid": true,
+            "evaluation_error": null
+        },
+        {
+            "question_id": "Q11",
+            "question": "Explain zero-shot, one-shot, and few-shot prompting and how the number of examples changes.",
+            "expected_answer": "Zero-shot prompting provides a question or instruction without an example. One-shot prompting includes one example of the desired output. Few-shot prompting provides multiple examples to demonstrate the desired structure and language.",
+            "generated_answer": "- **Zero‑shot prompting**: The user issues a question or instruction without providing any example of the desired output. The model relies on its pretrained knowledge to generate a response.  \n  [Source: Generative-AI-and-LLMs-for-Dummies.pdf, Page 29]\n\n- **One‑shot prompting**: The user includes a single example of the desired output in the prompt. This example helps the model understand the format or style expected.  \n  [Source: Generative-AI-and-LLMs-for-Dummies.pdf, Page 29]\n\n- **Few‑shot prompting**: The user supplies multiple examples (more than one) of the desired output. Providing several examples further clarifies the output structure and language for the model.  \n  [Source: Generative-AI-and-LLMs-for-Dummies.pdf, Page 29]\n\n**Effect of the number of examples**  \nAdding more examples (moving from zero‑shot to one‑shot to few‑shot) gives the model additional context about the desired output format, tone, and content, which can lead to more targeted and relevant completions.  \n  [Source: Generative-AI-and-LLMs-for-Dummies.pdf, Page 28]",
+            "answerability": "SUFFICIENT",
+            "relevance_score": 5,
+            "completeness_score": 5,
+            "relevance_completeness_reason": "The generated answer accurately defines zero‑shot, one‑shot, and few‑shot prompting, explains how the number of examples changes, and matches all key points from the expected answer.",
+            "citation_valid": true,
+            "claim_verification_valid": true,
+            "evaluation_error": null
+        },
+        {
+            "question_id": "Q12",
+            "question": "What are the three basic steps for fine-tuning a pretrained language model?",
+            "expected_answer": "First, select a pretrained LLM relevant to the use case. Second, identify related datasets and use examples of prompts and desired data to adjust the model weights. Third, evaluate the fine-tuned model against requirements and adjust factors such as learning rate or batch size if needed.",
+            "generated_answer": "The three basic steps for fine‑tuning a pretrained language model are:\n\n- Select the pretrained LLM that is most germane to the use case.  \n  [Source: Generative-AI-and-LLMs-for-Dummies.pdf, Page: 30]  \n- Identify data sets related to the use case to refine the LLM, teaching the model how to respond based on a training data set that includes examples of prompts and the data needed to answer or complete the prompt.  \n  [Source: Generative-AI-and-LLMs-for-Dummies.pdf, Page: 30]  \n- Evaluate the fine‑tuned LLM to verify results meet requirements.  \n  [Source: Generative-AI-and-LLMs-for-Dummies.pdf, Page: 30]",
+            "answerability": "SUFFICIENT",
+            "relevance_score": 5,
+            "completeness_score": 4,
+            "relevance_completeness_reason": "The answer correctly lists the three main steps (select LLM, identify data, evaluate), directly addressing the question. However, it omits the detail about adjusting training hyper‑parameters (learning rate, batch size) when needed, which is part of the expected answer.",
+            "citation_valid": true,
+            "claim_verification_valid": true,
+            "evaluation_error": null
+        },
+        {
+            "question_id": "Q13",
+            "question": "How does retrieval-augmented generation help address limitations of a pretrained LLM, and what role do vector data and external documents play?",
+            "expected_answer": "RAG retrieves relevant information stored as vectors from sources such as current information, private wikis, documents, and knowledge bases, then supplies it to the LLM as context. This can help address outdated model knowledge, limited knowledge of specialized subjects, and lack of access to proprietary information, producing more contextually appropriate responses.",
+            "expected_behavior": "ANSWER",
+            "generated_answer": "I generated a response, but one or more factual claims could not be verified against their cited document passages. Please try narrowing your question.",
+            "answerability": "CLAIM_VERIFICATION_FAILED",
+            "retrieved_source_count": 37,
+            "sources": [
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 14,
+                    "distance": null,
+                    "content": "to communicate across linguistic barriers. By leveraging this \nunderstanding, LLMs can accurately convert text from one \nlanguage to another, ensuring effective and reliable transla-\ntion. This breakthrough in language processing has greatly \nenhanced accessibility and global communication, allowing \nindividuals and businesses to connect, collaborate, and \nunderstand each other more easily, regardless of language \ndifferences.\n»\n» LLMs for text retrieval, summarization, and search: LLMs",
+                    "chunk_index": 2,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 14,
+                    "distance": 1.0582,
+                    "content": "differences.\n»\n» LLMs for text retrieval, summarization, and search: LLMs \nare pretrained on vast amounts of text data, allowing them \nto grasp the nuances of language and comprehend the \nmeaning of text. They can search through large databases  \nor the Internet in general to locate relevant information \nbased on user-defined queries. LLMs can also generate \nconcise summaries while maintaining the essence of the \noriginal information. For example, a tech company might use",
+                    "chunk_index": 3,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 14,
+                    "distance": null,
+                    "content": "original information. For example, a tech company might use \nan LLM to optimize content for search engines by suggesting \nrelevant keywords, giving visibility into common search \nqueries associated with the topic, and ensuring crawlability.\nGen AI models, and hence the decisions made from those models, \nare only as good as the data that supports them. The more data \nthese models ingest and the more situations they encounter, the \nsmarter and more comprehensive they become.\nPretrained models",
+                    "chunk_index": 4,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 22,
+                    "distance": null,
+                    "content": "data sets in vector form, where words are represented by num-\nbers in a multidimensional space, it becomes easier for the mod-\nels to compare and analyze information. Vector databases store \ndata as mathematical representations that can be easily parsed \nby ML models. These vector “embeddings” are the most efficient \nway to process and store quantitative representations of natural \nlanguage. Data can be identified based on similarity metrics, such",
+                    "chunk_index": 1,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 22,
+                    "distance": 0.9688,
+                    "content": "language. Data can be identified based on similarity metrics, such \nas distance between two vectors, instead of exact matches, which \nsaves a tremendous amount of processing time (see Figure 2-2).\nVector databases enable gen AI systems to quickly retrieve rel-\nevant data during the generation and inference processes. They \nare particularly useful for ML models because of their capability \nto power key language applications such as search, recommenda-\ntions, and text generation.",
+                    "chunk_index": 2,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 22,
+                    "distance": 1.0094,
+                    "content": "to power key language applications such as search, recommenda-\ntions, and text generation.\nMake sure that your data platform includes vector search func-\ntionality that can handle essential gen AI tasks that help you \ncontextualize LLMs with your data, such as retrieval-augmented \ngeneration (RAG), in-context learning (ICL), and vector similar-\nity search (VSS). For more information on these concepts, see \nChapter 3.\nFIGURE 2-2: A word can be identified by the group of words that are used",
+                    "chunk_index": 3,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 22,
+                    "distance": 0.9577,
+                    "content": "Chapter 3.\nFIGURE 2-2: A word can be identified by the group of words that are used \nwith it frequently. This is the basis for creating vector embeddings.",
+                    "chunk_index": 4,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 27,
+                    "distance": null,
+                    "content": "CHAPTER 3  LLM App Project Lifecycle      21\nThese materials are © 2024 John Wiley & Sons, Inc. Any dissemination, distribution, or unauthorized use is strictly prohibited.\nComparing small and large  \nlanguage models\nThe parameters in a language model refer to the trainable vari-\nables. More parameters mean more knowledge is part of the \nmodel out of the box, but bigger isn’t always better. Smaller LLMs \nhave fewer parameters and thus consume less compute resources",
+                    "chunk_index": 0,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 27,
+                    "distance": 1.0557,
+                    "content": "have fewer parameters and thus consume less compute resources \nand are faster to fine-tune and deploy. They’re well suited for \nrunning very specific tasks in a more cost-effective way. LLMs \nhave a higher number of parameters (typically 10 billion or more) \nand can learn more nuanced language patterns, and provide more \naccurate and contextually relevant outputs for a wider range of \nscenarios. However, they require more resources to train and \nadapt to your needs.",
+                    "chunk_index": 1,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 27,
+                    "distance": null,
+                    "content": "scenarios. However, they require more resources to train and \nadapt to your needs.\nFor example, with only 117 million parameters, GPT-2 is a good \nchoice for a narrow set of  tasks such as language completion and \nsummarization. With 175 billion parameters, GPT-3 is better for \ncomplex tasks, such as translating text and generating dialogue.\nThe choice between small and large language models is a cost-\nperformance tradeoff, it all depends on the set of use cases that",
+                    "chunk_index": 2,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 27,
+                    "distance": 0.912,
+                    "content": "performance tradeoff, it all depends on the set of use cases that \nneed to be supported by a single model.\nSELECTION CRITERIA FOR LLMS\nWhen selecting the right LLM for a gen AI project, consider:\n•\t Task alignment: Choose an LLM that aligns to the task, such as GPT \nfor conversational applications or BioBERT for biomedical research.\n•\t Training data: Evaluate whether the LLM has been trained on \ndata that matches the domain or context of the project.",
+                    "chunk_index": 3,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 27,
+                    "distance": null,
+                    "content": "data that matches the domain or context of the project.\n•\t Model size and complexity: Models with tens of billions of \nparameters provide higher-quality outputs but require more  \ncomputational resources.\n•\t Adapting and tuning: Determine if the chosen LLM can be  \neffectively contextualized with prompts or fine-tuning.\n•\t Ecosystem and support: Investigate the availability of resources, \ntools, and community support surrounding the LLM.",
+                    "chunk_index": 4,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 28,
+                    "distance": null,
+                    "content": "22      Generative AI and LLMs For Dummies, Snowflake Special Edition\nThese materials are © 2024 John Wiley & Sons, Inc. Any dissemination, distribution, or unauthorized use is strictly prohibited.\nAdapting LLMs to Your Use Case\nThis list highlights various techniques that you can use to tailor \nthe LLM to meet your specific needs:\n»\n» Prompt engineering is the process of optimizing text \nprompts to guide the LLM to generate pertinent responses.\n»",
+                    "chunk_index": 0,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 28,
+                    "distance": 0.7322,
+                    "content": "prompts to guide the LLM to generate pertinent responses.\n»\n» In-context learning (ICL) allows the model to dynamically \nupdate its understanding during a conversation, resulting in \nmore contextually relevant responses.\n»\n» Retrieval-augmented generation (RAG) combines retrieval \nand generation models to surface new relevant data as part \nof a prompt.\n»\n» Fine-tuning entails customizing a pretrained LLM to \nenhance its performance for specific domains or tasks.\n»",
+                    "chunk_index": 1,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 28,
+                    "distance": null,
+                    "content": "enhance its performance for specific domains or tasks.\n»\n» Reinforcement learning from human feedback (RLHF) is \nthe ongoing approach to fine-tuning in near real time by \nproviding the model with feedback from human evaluators \nwho guide and improve its responses.\nEach of these techniques is described in further detail in the \nfollowing sections.\nEngineering prompts\nLLMs are sophisticated predictive models that anticipate the next",
+                    "chunk_index": 2,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 29,
+                    "distance": null,
+                    "content": "as relevant documents or proprietary content, it becomes better \nequipped to generate accurate and coherent responses within \nthat context. For example, you could use ICL to train a customer \nsupport chatbot on your company-specific documents, emails, and \ntechnical support tickets, helping it to respond more effectively to \nquestions about your organization’s products and services.\nICL allows users to give context to the model using private data,",
+                    "chunk_index": 4,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 29,
+                    "distance": 0.9723,
+                    "content": "ICL allows users to give context to the model using private data, \nenhancing its performance in specific domains. This is a simple \nway to help language models understand and generate text that’s \ncontextually relevant to specific tasks, scenarios, and domains.\nAugmenting text retrieval\nRAG leverages a pretrained language model in conjunction with \na large-scale vector search system to enhance the content- \ngeneration process. It addresses some of the common problems",
+                    "chunk_index": 5,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 30,
+                    "distance": null,
+                    "content": "and knowledge bases. By retrieving this additional information, \nmodels can produce more accurate and contextually appropriate \nresponses. For example, you might use RAG to generate purchase \nrecommendations in a chat by allowing it to retrieve informa-\ntion on a customer’s stated preferences and purchase history, \nenabling more personalized interactions.\nFine-tuning language models\nFine-tuning enables you to adapt an LLM to particular tasks by",
+                    "chunk_index": 2,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 30,
+                    "distance": 0.9646,
+                    "content": "Fine-tuning language models\nFine-tuning enables you to adapt an LLM to particular tasks by \nupdating the parameters of a pretrained model. These techniques \nempower users to shape LLMs according to their preferences and \nachieve better results in various applications.\nADJUSTING MODEL PARAMETERS\nFine-tuning allows you to adjust a model’s parameters to achieve  \nbetter results. There are three basic steps to the process:\n1.\t Select the pretrained LLM that is most germane to the use case.",
+                    "chunk_index": 3,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 30,
+                    "distance": null,
+                    "content": "1.\t Select the pretrained LLM that is most germane to the use case.\n2.\t Identify data sets related to the use case to refine the LLM.\nTeach the model how to respond based on a training data set  \nthat includes examples of prompts as well as the data the model \nneeds to answer or complete the prompt. In this process, the \nmodel weights are adjusted to get better at generating responses \nto the new set of prompts.\n3.\t Evaluate the fine-tuned LLM to verify results meet requirements.",
+                    "chunk_index": 4,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 30,
+                    "distance": 1.0559,
+                    "content": "to the new set of prompts.\n3.\t Evaluate the fine-tuned LLM to verify results meet requirements.\nYou can adjust the learning rate, batch size, and other factors to \nimprove outcomes.",
+                    "chunk_index": 5,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 31,
+                    "distance": null,
+                    "content": "treatment plans, resulting in more effective and precise medical \ninterventions. In the entertainment industry, you can use RLHF \nto generate personalized recommendations for users, enhancing \ntheir viewing or listening experiences.\nRLHF can improve a model’s performance over the original, pre-\ntrained version. It can also help you to avoid potentially harmful \nor inaccurate language that results when models are trained on \ndata from the Internet, where such language is common.",
+                    "chunk_index": 4,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 31,
+                    "distance": 0.9915,
+                    "content": "data from the Internet, where such language is common.\nUsing a vector database\nLLMs use vector embeddings to represent textual elements, with \neach word mapped to a token ID and transformed into a vector \n(for more on this, see Chapter 2). These mathematical represen-\ntations enable efficient storage and searching of data, as well as \nidentification of semantically related text.",
+                    "chunk_index": 5,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 32,
+                    "distance": null,
+                    "content": "26      Generative AI and LLMs For Dummies, Snowflake Special Edition\nThese materials are © 2024 John Wiley & Sons, Inc. Any dissemination, distribution, or unauthorized use is strictly prohibited.\nA vector database is important because it enables efficient storage, \nretrieval, and manipulation of vector embeddings. By assigning a \nunique key to each vector, the database allows for quick and direct \naccess to the content at a discrete level. This capability is par-",
+                    "chunk_index": 0,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 32,
+                    "distance": 1.1145,
+                    "content": "access to the content at a discrete level. This capability is par-\nticularly valuable in applications like RAG, where rapid retrieval \nand matching of vectors allow the model to discover semantically \nrelated text, such as a product that’s similar to one that a cus-\ntomer searched for previously.\nImplementing LLM Applications\nSelecting and adapting an LLM is an iterative process. Once you \nhave a model that’s well aligned with your needs, you can deploy",
+                    "chunk_index": 1,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 32,
+                    "distance": null,
+                    "content": "have a model that’s well aligned with your needs, you can deploy \nit to continuously run inference as a stand-alone service or as \npart of an application user interface.\nDeploying apps into containers\nMany DevOps teams use containerization software, such as Docker, \nto package their LLM applications. Containers can be consistently \ndeployed across many types of computing environments. This \nis useful for sophisticated AI models, which may have special",
+                    "chunk_index": 2,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 36,
+                    "distance": null,
+                    "content": "caching, feature injection, and context retrieval. These are \nintegral components of data pipelines that feed the LLMs because \nthey enhance the performance, personalization, and accuracy of \nAI models.\nSemantic caching\nSemantic caching involves temporarily storing semantic represen-\ntations or embeddings of data. By employing semantic caching \ntechniques, AI systems can provide more precise, meaningful, \nand efficient responses. For example, let’s say that you have a",
+                    "chunk_index": 2,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 36,
+                    "distance": 1.0731,
+                    "content": "and efficient responses. For example, let’s say that you have a \nchatbot that needs to generate responses to user queries. Before \nthe bot goes live, it can precompute the semantic representations \nof a large set of possible user queries and store them in a cache. \nThese representations capture the underlying meaning or intent \nof the queries. When a user interacts with the chatbot, instead of \nprocessing the query from scratch, the system can retrieve the",
+                    "chunk_index": 3,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 36,
+                    "distance": 1.0676,
+                    "content": "processing the query from scratch, the system can retrieve the \nprecomputed semantic representation from the cache. This sig-\nnificantly reduces the computational overhead and speeds up the \nresponse generation process.\nSemantic caching allows AI systems to generate responses more \nquickly and efficiently by having relevant data easily accessible \nfor computations. It can be particularly useful in scenarios where \nreal-time or near real-time responses are required, such as in",
+                    "chunk_index": 4,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 36,
+                    "distance": null,
+                    "content": "real-time or near real-time responses are required, such as in \nchatbots, virtual assistants, or recommendation systems.\nFeature injection\nFeature injection refers to the process of incorporating additional \ninformation or features into the AI model. Although feature engi-\nneering is a general practice in data science, feature injection is \na specialized technique used to enhance the performance and",
+                    "chunk_index": 5,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 37,
+                    "distance": null,
+                    "content": "By introducing features that are relevant to a specific prompt, \nLLMs can gain a deeper understanding of the data and can better \ncapture complex patterns and relationships.\nContext retrieval\nContext retrieval involves retrieving relevant contextual informa-\ntion to enhance the understanding of AI models. By considering \nthe surrounding context, such as previous interactions or user \nhistory, AI systems can generate more accurate and personal-",
+                    "chunk_index": 1,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 37,
+                    "distance": 0.9253,
+                    "content": "history, AI systems can generate more accurate and personal-\nized completions. For example, a customer support system might \nuse context retrieval to provide personal assistance. If a customer \nhas previously interacted with the support system and mentioned \na specific issue or order number, the system can retrieve that \ncontext to better understand the customer’s current inquiry or \nconcern. Retrieval-augmented generation (RAG), a type of in-",
+                    "chunk_index": 2,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 37,
+                    "distance": 0.9949,
+                    "content": "concern. Retrieval-augmented generation (RAG), a type of in- \ncontext learning (ICL), is also important in this context. See \nChapter 3 for additional information.\nProcessing for Inference\nProcessing for inference involves running the necessary computa-\ntions to apply a trained model to new data and generate predic-\ntions or outcomes. For example, if you’re creating a generative AI \n(gen AI) app to quickly analyze hundreds of contracts to identify",
+                    "chunk_index": 3,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 37,
+                    "distance": null,
+                    "content": "(gen AI) app to quickly analyze hundreds of contracts to identify \nareas of business risk, you need to help the model learn what types \nof language or clauses to spend more time on. The app that sits \non top of the model becomes the interface for the legal and risk \nteams to either adjust the contracts or find ways to mitigate risks \non existing agreements. There are three primary considerations:\n»\n» Infrastructure: This involves selecting suitable hardware",
+                    "chunk_index": 4,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 42,
+                    "distance": null,
+                    "content": "36      Generative AI and LLMs For Dummies, Snowflake Special Edition\nThese materials are © 2024 John Wiley & Sons, Inc. Any dissemination, distribution, or unauthorized use is strictly prohibited.\nAll gen AI applications must perform the basic function of pass-\ning input to the LLM and returning the results or completions. \nThis is often done through an orchestration library that simplifies \naccess to external data sources and connects to APIs within other \napplications.",
+                    "chunk_index": 0,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 42,
+                    "distance": 0.9425,
+                    "content": "access to external data sources and connects to APIs within other \napplications.\nUsing retrieval-augmented generation (RAG) to connect LLMs \nto external data sources is an important tactic when you need \nto update the model with current information, such as break-\ning news or new research (see Chapter 3 for more on this topic). \n­However, many text sources are too long to fit into the limited \ncontext window of the model, which typically holds only a few",
+                    "chunk_index": 1,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 42,
+                    "distance": null,
+                    "content": "context window of the model, which typically holds only a few \nthousand tokens. Instead, the external data sources are divided \ninto chunks (split), each of which will fit in the context window \n(and chained together). Packages such as LangChain can handle \nthis work for you.\nORCHESTRATING AI PROJECTS\nOrchestration libraries simplify access to external data sources and \nconnect to APIs within other applications in a number of ways, \nincluding:",
+                    "chunk_index": 2,
+                    "is_adjacent": true
+                }
+            ],
+            "evaluation_status": "UNKNOWN_STATUS",
+            "relevance_score": null,
+            "completeness_score": null,
+            "relevance_completeness_reason": null,
+            "citation_valid": true,
+            "claim_verification_valid": false,
+            "abstention_correct": null,
+            "error_type": null,
+            "evaluation_error": "Unexpected answerability value: CLAIM_VERIFICATION_FAILED"
+        },
+        {
+            "question_id": "Q14",
+            "question": "Describe the main stages of the LLM application lifecycle, from defining a use case through implementation.",
+            "expected_answer": "The lifecycle includes defining the business use case and scope, identifying the proprietary data needed, selecting an appropriate LLM, adapting it using techniques such as prompting, in-context learning, RAG, fine-tuning or RLHF, and implementing the application through deployment, hardware allocation, and integration with data and applications.",
+            "expected_behavior": "ANSWER",
+            "generated_answer": "I generated a response, but its citations could not be verified against the retrieved documents. Please try asking the question again.",
+            "answerability": "CITATION_INVALID",
+            "retrieved_source_count": 22,
+            "sources": [
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 5,
+                    "distance": null,
+                    "content": "Explaining the Importance of Generative AI to the Enterprise....... 7\nPretrained models........................................................................... 8\nSecurity versus ease of use............................................................ 9\nManaging Gen AI Projects with a Cloud Data Platform..................10\nCHAPTER 2:\t Understanding Large Language Models..................11\nCategorizing LLMs...............................................................................11",
+                    "chunk_index": 3,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 5,
+                    "distance": 0.9336,
+                    "content": "Categorizing LLMs...............................................................................11\nDefining general-purpose LLMs..................................................12\nUsing task-specific and domain-specific LLMs...........................14\nReviewing the Technology Behind LLMs..........................................14\nIntroducing key terms and concepts..........................................15\nExplaining the importance of vector embeddings....................16",
+                    "chunk_index": 4,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 5,
+                    "distance": null,
+                    "content": "Explaining the importance of vector embeddings....................16\nIdentifying developer tools and frameworks.............................17\nEnforcing data governance and security....................................17\nExtending governance for all data types....................................18\nCHAPTER 3: \tLLM App Project Lifecycle...................................................19\nDefining the Use Case and Scope.....................................................19",
+                    "chunk_index": 5,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 5,
+                    "distance": 0.972,
+                    "content": "Defining the Use Case and Scope.....................................................19\nSelecting the right LLM.................................................................20\nComparing small and large language models...........................21\nAdapting LLMs to Your Use Case......................................................22\nEngineering prompts....................................................................22",
+                    "chunk_index": 6,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 5,
+                    "distance": null,
+                    "content": "Engineering prompts....................................................................22\nLearning from context..................................................................23\nAugmenting text retrieval.............................................................23\nFine-tuning language models.......................................................24\nReinforcement learning................................................................25",
+                    "chunk_index": 7,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 10,
+                    "distance": null,
+                    "content": "intelligent, creative responses when queried. Successful LLMs are \ntrained on enormous data sets typically measured in petabytes \n(a million gigabytes). Training data has often been sourced from \nbooks, articles, websites, and other text-based sources, mostly in \nthe public domain. Using deep learning techniques, these models \nexcel at understanding and generating text similar to human-\nproduced content. Today’s LLMs power many modern applica-",
+                    "chunk_index": 5,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 10,
+                    "distance": 1.0595,
+                    "content": "produced content. Today’s LLMs power many modern applica-\ntions, including content creation tools, language translation apps, \ncustomer service chatbots, financial analysis sites, scientific \nresearch repositories, and advanced Internet search tools.",
+                    "chunk_index": 6,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 15,
+                    "distance": null,
+                    "content": "the NVIDIA BioNeMo service and framework) can understand the \nlanguage of chemistry and learn the relationships between atoms \nin real-world molecules, giving researchers a powerful tool for \nfaster drug discovery. Pharmaceutical companies can fine-tune \nthese foundation models using their own proprietary data. Train-\ning these commercial foundation models is an immense effort \nthat costs tens of millions of dollars. Fortunately, businesses that",
+                    "chunk_index": 1,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 15,
+                    "distance": 0.9969,
+                    "content": "that costs tens of millions of dollars. Fortunately, businesses that \nuse them don’t have to repeat that massive process to adapt an \nLLM to their needs; they can adapt an existing foundation model \nfor a fraction of that amount.\nLarge technology companies are constantly inventing new model \narchitectures, even as they expand the capabilities of their exist-\ning LLMs (for more on this, see Chapter 2). Thousands of open-\nsource models are available on public sites such as GitHub and",
+                    "chunk_index": 2,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 15,
+                    "distance": null,
+                    "content": "source models are available on public sites such as GitHub and \nHugging Face. Developers can use the pretrained AI models as a \nfoundation for creating custom AI apps.\nSecurity versus ease of use\nAll logical reasoning engines need data to function. Although many \nof today’s LLMs have been trained on vast amounts of Internet \ndata, they become even more powerful and relevant when they’re \ntrained with enterprise data. Because much of this data is pro-",
+                    "chunk_index": 3,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 25,
+                    "distance": 0.8467,
+                    "content": "CHAPTER 3  LLM App Project Lifecycle      19\nThese materials are © 2024 John Wiley & Sons, Inc. Any dissemination, distribution, or unauthorized use is strictly prohibited.\nChapter 3\nIN THIS CHAPTER\n»\n» Defining the scope of the project\n»\n» Selecting an appropriate LLM\n»\n» Adapting LLMs to particular tasks\n»\n» Exploring prompt engineering, fine-\ntuning LLM models, and more\n»\n» Exposing data and LLMs as applications\nLLM App Project \nLifecycle\nT",
+                    "chunk_index": 0,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 25,
+                    "distance": 0.9889,
+                    "content": "tuning LLM models, and more\n»\n» Exposing data and LLMs as applications\nLLM App Project \nLifecycle\nT\nhe generative AI (gen AI) project lifecycle guides you \nthrough the process of selecting, adapting, and implement-\ning large language models (LLMs) as you create AI applica-\ntions. This chapter describes the major steps including defining \nthe use case, selecting an LLM, and guiding the use and \n­customization of the model for the project. It also covers the key",
+                    "chunk_index": 1,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 25,
+                    "distance": null,
+                    "content": "­customization of the model for the project. It also covers the key \nconsiderations in model customization steps.\nDefining the Use Case and Scope\nThe first step in the gen AI project lifecycle (see Figure 3-1) is to \nidentify the business problem or use case. For example, you might \nwant to use gen AI to create personalized product descriptions, \nsummarize transcripts, extract answers from documents, create \ncompelling characters for a video game, or to train a computer",
+                    "chunk_index": 2,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 26,
+                    "distance": null,
+                    "content": "net, which gives the models their knowledge of language as well \nas many aspects of the world around us. More than likely, you \nhave a project in mind that requires specific domain knowledge \nor access to internal information. For example, to create product \ndescriptions for an e-commerce system, you might begin with \npublic data that describes the general types of products, supple-\nmented by internal data that identifies the unique aspects of your \nproducts.",
+                    "chunk_index": 1,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 26,
+                    "distance": 0.5872,
+                    "content": "mented by internal data that identifies the unique aspects of your \nproducts.\nDefining the use case sets the foundation for clarifying the \n­business problem and or the goal to be achieved. It will help define \ndata and user experience requirements.\nSelecting the right LLM\nMany different language models are available for public use \n(for more on this, see Chapter  2). Hosted LLMs such as Chat-\nGPT and Bard are provided as a service that anybody can access,",
+                    "chunk_index": 2,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 26,
+                    "distance": null,
+                    "content": "GPT and Bard are provided as a service that anybody can access, \nvia a user interface or via APIs. This makes interacting with the \nLLMs very easy because there’s no overhead to host and scale \nthe ­infrastructure where it runs. Open-source LLMs like Llama \nare freely available for download and modification, and you can \ndeploy them in your own environment. Although this gives you \nmore control, it also requires you to set up and maintain the",
+                    "chunk_index": 3,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 27,
+                    "distance": null,
+                    "content": "performance tradeoff, it all depends on the set of use cases that \nneed to be supported by a single model.\nSELECTION CRITERIA FOR LLMS\nWhen selecting the right LLM for a gen AI project, consider:\n•\t Task alignment: Choose an LLM that aligns to the task, such as GPT \nfor conversational applications or BioBERT for biomedical research.\n•\t Training data: Evaluate whether the LLM has been trained on \ndata that matches the domain or context of the project.",
+                    "chunk_index": 3,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 27,
+                    "distance": 1.0584,
+                    "content": "data that matches the domain or context of the project.\n•\t Model size and complexity: Models with tens of billions of \nparameters provide higher-quality outputs but require more  \ncomputational resources.\n•\t Adapting and tuning: Determine if the chosen LLM can be  \neffectively contextualized with prompts or fine-tuning.\n•\t Ecosystem and support: Investigate the availability of resources, \ntools, and community support surrounding the LLM.",
+                    "chunk_index": 4,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 33,
+                    "distance": 0.9325,
+                    "content": "CHAPTER 3  LLM App Project Lifecycle      27\nThese materials are © 2024 John Wiley & Sons, Inc. Any dissemination, distribution, or unauthorized use is strictly prohibited.\nSome data platforms also allow you to use data, applications, and \nmodels from third-party providers, instantly available as native \napps within an associated marketplace.\nDevelopers and data scientists in large enterprises and other \norganizations must deal with massive amounts of proprietary",
+                    "chunk_index": 0,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 33,
+                    "distance": null,
+                    "content": "organizations must deal with massive amounts of proprietary \ndata to run, tune, and deploy their models. Unfortunately, many \nof these scarce technology professionals must spend their time \nmanaging compute and storage resources for these ­applications \nrather than focusing on the business problems they’re ­trying to \nsolve. Select a cloud data platform that offers serverless access to \nLLMs as well as container services for running gen AI apps in a fully",
+                    "chunk_index": 1,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 42,
+                    "distance": null,
+                    "content": "connect to APIs within other applications in a number of ways, \nincluding:\n•\t Chaining together different prompts: Allows developers to com-\nbine prompts to create more complex applications. This is useful \nfor tasks such as generating creative text formats, answering ques-\ntions in a comprehensive way, and providing assistance with tasks.\n•\t Connecting to data sources: Connect to external data sources, \nsuch as databases, APIs, and files. This allows developers to build",
+                    "chunk_index": 3,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 42,
+                    "distance": 0.9347,
+                    "content": "such as databases, APIs, and files. This allows developers to build \napplications that can access and process information from myriad \nenterprise sources.\n•\t Scaling to multiple LLMs: Use to scale AI applications that have \ninteraction among multiple LLMs. This can become harder to \nmaintain but can also allow developers to use specialized LLMs  \nfor different tasks.",
+                    "chunk_index": 4,
+                    "is_adjacent": false
+                }
+            ],
+            "evaluation_status": "UNKNOWN_STATUS",
+            "relevance_score": null,
+            "completeness_score": null,
+            "relevance_completeness_reason": null,
+            "citation_valid": false,
+            "claim_verification_valid": null,
+            "abstention_correct": null,
+            "error_type": null,
+            "evaluation_error": "Unexpected answerability value: CITATION_INVALID"
+        },
+        {
+            "question_id": "Q15",
+            "question": "What production considerations does the book identify for inference, latency, and cloud costs?",
+            "expected_answer": "Inference considerations include infrastructure, access, and consumption. Latency is affected by model size and complexity, input volume, and network distance between compute and storage; strategies include smaller models, inference optimization, efficient hardware, and keeping processing close to data. Cloud costs include data transfer, storage, and compute consumption.",
+            "expected_behavior": "ANSWER",
+            "generated_answer": "I found related information in the available documents, but the retrieved evidence is not sufficient to answer your question reliably.",
+            "answerability": "INSUFFICIENT",
+            "retrieved_source_count": 26,
+            "sources": [
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 4,
+                    "distance": null,
+                    "content": "book for your business or organization, please contact our Business Development Department in \nthe U.S. at 877-409-4177, contact info@dummies.biz, or visit www.wiley.com/go/custompub.  \nFor information about licensing the For Dummies brand for products or services, contact \nBrandedRights&Licenses@Wiley.com.\nISBN 978-1-394-23842-2 (pbk); ISBN 978-1-394-23843-9 (ebk)\nPublisher’s Acknowledgments\nSome of the people who helped bring this book to market include the following:",
+                    "chunk_index": 8,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 4,
+                    "distance": 1.1633,
+                    "content": "Some of the people who helped bring this book to market include the following:\nDevelopment Editor: Nicole Sholly\nProject Manager: Jennifer Bingham\nAcquisitions Editor: Traci Martin\nEditorial Manager: Rev Mengle\nSales Manager: Molly Daugherty\nContent Refinement Specialist: \nSaikarthick Kumarasamy",
+                    "chunk_index": 9,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 16,
+                    "distance": null,
+                    "content": "10      Generative AI and LLMs For Dummies, Snowflake Special Edition\nThese materials are © 2024 John Wiley & Sons, Inc. Any dissemination, distribution, or unauthorized use is strictly prohibited.\nworkgroups can access easily and securely. This allows you to \ncentralize data governance and democratize access to gen AI ini-\ntiatives across your organization while minimizing complexity \nand optimizing costs.\nManaging Gen AI Projects with  \na Cloud Data Platform",
+                    "chunk_index": 0,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 16,
+                    "distance": 0.7161,
+                    "content": "and optimizing costs.\nManaging Gen AI Projects with  \na Cloud Data Platform\nA cloud data platform is a specialized cloud service optimized for \nstoring, analyzing, and sharing large and diverse volumes of data. \nIt unifies data security and data governance activities by ensuring \nthat all users leverage a single copy of data. It fosters ­collaboration \nand ensures that the organization has a scalable data environ-\nment for new foundation models and related analytic endeavors.",
+                    "chunk_index": 1,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 16,
+                    "distance": 0.611,
+                    "content": "ment for new foundation models and related analytic endeavors. \nA cloud data platform extends your AI horizons by allowing you \nto store your first-party data and leverage a network of data from \n­second- and third-party data providers as well. It provides a pro-\ntected ecosystem where you can easily and securely share models \nand data sets, internally and with partners and customers.\nBy utilizing a cloud data platform, you can seamlessly leverage",
+                    "chunk_index": 2,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 16,
+                    "distance": null,
+                    "content": "By utilizing a cloud data platform, you can seamlessly leverage \nexisting infrastructure to support gen AI initiatives with mini-\nmal hassle. As a fully managed service, the platform eliminates \nthe need to deal with the complexities and technical overhead \nof building and managing infrastructure. You can easily provi-\nsion and effortlessly scale compute resources for each type of \ndata, such as GPUs for model training, fine-tuning, and infer-",
+                    "chunk_index": 3,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 24,
+                    "distance": null,
+                    "content": "18      Generative AI and LLMs For Dummies, Snowflake Special Edition\nThese materials are © 2024 John Wiley & Sons, Inc. Any dissemination, distribution, or unauthorized use is strictly prohibited.\nAll gen AI project stakeholders should take care to protect sensi-\ntive data as it is accessed, shared, and exchanged with LLMs and \ngen AI applications. When you conduct these projects within a \ncloud data platform, you can uphold data security, data privacy,",
+                    "chunk_index": 0,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 24,
+                    "distance": 0.698,
+                    "content": "cloud data platform, you can uphold data security, data privacy, \nand data governance without imposing intrusive restrictions on \nthe workforce.\nExtending governance for all data types\nA modern cloud data platform extends governance to all types of \ndata  — structured, semistructured, and unstructured. This is a \nunique capability not necessarily offered by cloud service object \nstores such as Amazon S3, Microsoft Azure Blob Storage, and",
+                    "chunk_index": 1,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 24,
+                    "distance": null,
+                    "content": "stores such as Amazon S3, Microsoft Azure Blob Storage, and \nGoogle Cloud Storage. These cloud services make it relatively easy \nto store unstructured data, such as PDF files, audio, and video, \nas binary large objects (blobs). However, granular access controls \nsuch as row-level permissions aren’t always available at the blob \nlevel. These services may broaden your access to complex data \ntypes but not without increasing risk. Even if you choose to store",
+                    "chunk_index": 2,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 32,
+                    "distance": null,
+                    "content": "is useful for sophisticated AI models, which may have special \nprocessing needs and require access to massive amounts of pro-\nprietary data.\nUnfortunately, the complexity of creating, developing, and run-\nning AI workloads at scale forces developers and data scientists \nto spend their time managing containers rather than developing \nnew applications.\nOne solution is to standardize on a cloud data platform that \nenables you to deploy, manage, and scale LLMs and other con-",
+                    "chunk_index": 3,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 32,
+                    "distance": 1.1972,
+                    "content": "enables you to deploy, manage, and scale LLMs and other con-\ntainerized workloads via an infrastructure that is fully managed \nby the data platform itself. This allows you to run LLM jobs within \na governed environment, and to take advantage of configurable \nhardware options, such as graphics processing units (GPUs).\nA comprehensive cloud data platform includes a scalable pool of \ncompute resources, which insulates your team from the complex-",
+                    "chunk_index": 4,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 32,
+                    "distance": null,
+                    "content": "compute resources, which insulates your team from the complex-\nities of managing and maintaining infrastructure. Moving gov-\nerned data outside of the data platform (thereby exposing it to \nadditional security risks) isn’t necessary to use it within your AI \nmodels and applications.",
+                    "chunk_index": 5,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 33,
+                    "distance": null,
+                    "content": "CHAPTER 3  LLM App Project Lifecycle      27\nThese materials are © 2024 John Wiley & Sons, Inc. Any dissemination, distribution, or unauthorized use is strictly prohibited.\nSome data platforms also allow you to use data, applications, and \nmodels from third-party providers, instantly available as native \napps within an associated marketplace.\nDevelopers and data scientists in large enterprises and other \norganizations must deal with massive amounts of proprietary",
+                    "chunk_index": 0,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 33,
+                    "distance": 0.8044,
+                    "content": "organizations must deal with massive amounts of proprietary \ndata to run, tune, and deploy their models. Unfortunately, many \nof these scarce technology professionals must spend their time \nmanaging compute and storage resources for these ­applications \nrather than focusing on the business problems they’re ­trying to \nsolve. Select a cloud data platform that offers serverless access to \nLLMs as well as container services for running gen AI apps in a fully",
+                    "chunk_index": 1,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 33,
+                    "distance": null,
+                    "content": "LLMs as well as container services for running gen AI apps in a fully \ngoverned, easy-to-provision, managed services environment.\nAllocating specialized hardware\nHaving the right hardware is essential for training, tuning, and \nrunning LLM models. GPUs can accelerate training and inference \nprocesses. Ideally, your cloud data platform should automatically \nprovision these hardware resources in the background.\nTo maximize deployment flexibility, select a cloud data platform",
+                    "chunk_index": 2,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 38,
+                    "distance": null,
+                    "content": "emphasizing the need for proper measures to protect \nsensitive data and ensure compliance with relevant regula-\ntions. A cloud data platform can alleviate these concerns.\n»\n» Consumption: LLMs can be accessed via APIs and software \nfunctions, enabling programmatic integration. They can also \nbe accessed through application-specific interfaces, making \nthem accessible to a broader range of users. The choice of \naccess method depends on the specific use case, target",
+                    "chunk_index": 1,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 38,
+                    "distance": 0.8698,
+                    "content": "access method depends on the specific use case, target \naudience, and the level of flexibility desired.\nReducing latency\nLatency refers to the time it takes the LLM to make predictions \nonce it receives input data. This is an important consideration \nfor gen AI projects that require real-time responses. For exam-\nple, if you’re creating a customer support chatbot, low latency \nis crucial to provide quick and efficient responses to customer",
+                    "chunk_index": 2,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 38,
+                    "distance": null,
+                    "content": "is crucial to provide quick and efficient responses to customer \ninquiries, enabling real-time interactions. As described through-\nout this book, keeping the processing close to the data is a key strat-\negy for reducing the latency of gen AI applications in a production \nenvironment. It also allows you to reduce the amount of data that \nneeds to be transferred between the compute resources and the \nstorage layer, improving performance while reducing costs and \ndata security risks.",
+                    "chunk_index": 3,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 39,
+                    "distance": 0.8684,
+                    "content": "CHAPTER 4  Bringing LLM Apps into Production      33\nThese materials are © 2024 John Wiley & Sons, Inc. Any dissemination, distribution, or unauthorized use is strictly prohibited.\nCalculating costs\nThe cost of using a cloud data platform is typically based on three \ninterrelated metrics: data transfer volume, data storage con-\nsumption, and compute resources. The best data platforms sepa-\nrate these three services to give administrators complete control",
+                    "chunk_index": 0,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 39,
+                    "distance": 0.6607,
+                    "content": "rate these three services to give administrators complete control \nover usage. Your data platform should make it easy to track the \nconsumption of all cloud services. This includes built-in resource \nmonitoring and management features that provide transparency \ninto usage and billing, ideally with granular chargeback capabili-\nties to tie usage to individual budgets, departments, and work-\ngroups. Data administrators can set guardrails to make sure no",
+                    "chunk_index": 1,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 39,
+                    "distance": null,
+                    "content": "groups. Data administrators can set guardrails to make sure no \nindividual or workgroup spends more than expected. For exam-\nple, they can set time-out periods for each type of workload, along \nwith auto suspend and auto resume features to automatically start \nand stop resource accounting when the platform isn’t processing \ndata. They may also set limits at a granular level, such as deter-\nmining how long a training model can run before it is terminated.",
+                    "chunk_index": 2,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 39,
+                    "distance": 1.1476,
+                    "content": "mining how long a training model can run before it is terminated.\nMake sure that the pricing model for your cloud data plat-\nform matches the value you obtain from it. Paying for a set \namount of storage and computing power, commonly known as \n­subscription-based pricing, can cause you to incur significant costs \nand requires regular management. To ensure that you don’t pay \nfor more capacity than you need, your cloud data platform should",
+                    "chunk_index": 3,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 39,
+                    "distance": 1.0184,
+                    "content": "for more capacity than you need, your cloud data platform should \noffer usage-based pricing with billing in per-second increments.\nCreating User Interfaces\nThe front-end user interface (UI) of a gen AI application provides \nusers with a way to input data, receive output from the processing \nengine, and control the application’s behavior. Most UIs are based \non some form of the following:\n»\n» Web apps are the most common type of front end for gen AI",
+                    "chunk_index": 4,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 39,
+                    "distance": null,
+                    "content": "on some form of the following:\n»\n» Web apps are the most common type of front end for gen AI \napps because they’re relatively easy to develop and can be \naccessed from any device with a web browser.\n»\n» Mobile apps tailored to specific devices, such as tablets and \nsmartphones, offer a more immersive and engaging \nexperience for users. They can take advantage of the unique \naspects of each platform and can cache data for offline use.",
+                    "chunk_index": 5,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 44,
+                    "distance": null,
+                    "content": "Establish consistent procedures for data security, data \nprivacy, and data governance to satisfy industry regulations \nand avoid compliance violations.\n3.\t\nDuring development and production, continually \nmonitor and audit gen AI apps to identify and mitigate \nany potential risks.\nThis may include monitoring the outputs of these applica-\ntions for sensitive information and regularly reviewing the \ntraining data to ensure that it is relevant and up to date.",
+                    "chunk_index": 2,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 44,
+                    "distance": 0.724,
+                    "content": "training data to ensure that it is relevant and up to date.\nTake advantage of a cloud data platform that allows you to break \ndown silos and extend consistent governance and security to dis-\nparate sources — internally from your enterprise applications and \nexternally from business partners and third-party data providers. \nThe platform should support popular programming languages, \nscalable GPU infrastructure, and provide flexibility to use open-\nsource tools to maximize options for your team.",
+                    "chunk_index": 3,
+                    "is_adjacent": false
+                }
+            ],
+            "evaluation_status": "RAG_INSUFFICIENT",
+            "relevance_score": null,
+            "completeness_score": null,
+            "relevance_completeness_reason": null,
+            "citation_valid": null,
+            "claim_verification_valid": null,
+            "abstention_correct": false,
+            "error_type": null,
+            "evaluation_error": null
+        },
+        {
+            "question_id": "Q16",
+            "question": "The previous answer explained prompt engineering as carefully crafting instructions and examples to guide an LLM's output.\n\nFollow-up question: How is that different from in-context learning?",
+            "expected_answer": "Prompt engineering focuses on designing and refining instructions and prompts to shape the output. In-context learning provides relevant contextual information, such as documents or proprietary content, so the model can respond more appropriately within a particular domain or scenario.",
+            "expected_behavior": "ANSWER",
+            "generated_answer": "Prompt engineering and in‑context learning are distinct techniques for influencing an LLM’s output.\n\n- **Prompt engineering** is the practice of carefully crafting the prompt text (instructions, examples, constraints) that is fed to the model at inference time. By shaping the prompt, users can steer the model toward a desired result.  \n  [Source: Generative‑AI‑and‑LLMs‑for‑Dummies.pdf, Page 28]  \n\n- **In‑context learning (ICL)** involves providing the model with a data set that aligns with the desired context or domain. By exposing the model to contextual information—such as relevant documents or proprietary content—the model learns to generate more accurate completions for that specific domain.  \n  [Source: Generative‑AI‑and‑LLMs‑for‑Dummies.pdf, Page 29]",
+            "answerability": "SUFFICIENT",
+            "retrieved_source_count": 10,
+            "sources": [
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 29,
+                    "distance": 0.5476,
+                    "content": "ensure clarity, provide insight to influence model performance.\nLearning from context\nAlthough prompt engineering involves carefully designing and \nrefining instructions to help the LLM formulate a useful and \naccurate completion, in-context learning (ICL) involves training a \nlanguage model with a data set that aligns with the desired context \nor domain. By exposing the model to contextual information, such \nas relevant documents or proprietary content, it becomes better"
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 28,
+                    "distance": 0.6264,
+                    "content": "Engineering prompts\nLLMs are sophisticated predictive models that anticipate the next \nword in a sequence based on the context provided to them as part \nof a process referred to as a completion. Carefully constructed \nprompts help these models deliver tailored content, yielding \nbetter completions. LLM performance is influenced not only by \nthe training data but also by the context provided by these user \ninputs — the prompts.\nPrompt engineering is the practice of crafting inputs to shape the"
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 29,
+                    "distance": 0.6625,
+                    "content": "marketing content.\n»\n» Few-shot prompting takes it a step further by providing multiple \nexamples to more clearly teach the LLM the desired output \nstructure and language.\nPrompt engineering involves carefully crafting prompts to coax \nthe language model toward a desired outcome based on explicit \ninstructions and context. A carefully constructed prompt will help \nensure clarity, provide insight to influence model performance.\nLearning from context"
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 28,
+                    "distance": 0.748,
+                    "content": "inputs — the prompts.\nPrompt engineering is the practice of crafting inputs to shape the \noutput of a language model and achieve a desired result. For \ninstance, if you’re using the LLM to generate a summary of a \n20-page research paper, you can engineer the prompt by speci-\nfying which sections of the document are most important, and \nwhat should be the word count of the output. By carefully crafting \nthe prompt, you can obtain more targeted and relevant responses."
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 21,
+                    "distance": 0.7963,
+                    "content": "prompt is given to the model, which then generates an answer. \nThe result produced by the model is known as a completion, and \nthe process of using the model to generate text is called inference.\nAs you will see in Chapters 3 and 4, users can influence the \nlearning process by providing well-crafted prompts or by \nusing techniques such as reinforcement learning with human \nfeedback (RLHF) to guide the model’s output. You’ll also learn"
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 28,
+                    "distance": 0.8618,
+                    "content": "the prompt, you can obtain more targeted and relevant responses. \nZero-shot, one-shot, and few-shot prompting are all techniques \nused in prompt engineering."
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 21,
+                    "distance": 0.978,
+                    "content": "junction with training on large data sets.\nIntroducing key terms and concepts\nToday’s LLMs are easy to use. Rather than requiring formal code \nto communicate with software libraries and application program-\nming interfaces (APIs), they can understand natural language \nor human instructions and perform tasks similar to a human. \nThe text you provide to a language model is called a prompt. The \nprompt is given to the model, which then generates an answer."
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 37,
+                    "distance": 1.0195,
+                    "content": "By introducing features that are relevant to a specific prompt, \nLLMs can gain a deeper understanding of the data and can better \ncapture complex patterns and relationships.\nContext retrieval\nContext retrieval involves retrieving relevant contextual informa-\ntion to enhance the understanding of AI models. By considering \nthe surrounding context, such as previous interactions or user \nhistory, AI systems can generate more accurate and personal-"
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 30,
+                    "distance": 0.8495,
+                    "content": "to the new set of prompts.\n3.\t Evaluate the fine-tuned LLM to verify results meet requirements.\nYou can adjust the learning rate, batch size, and other factors to \nimprove outcomes."
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 30,
+                    "distance": 0.9053,
+                    "content": "1.\t Select the pretrained LLM that is most germane to the use case.\n2.\t Identify data sets related to the use case to refine the LLM.\nTeach the model how to respond based on a training data set  \nthat includes examples of prompts as well as the data the model \nneeds to answer or complete the prompt. In this process, the \nmodel weights are adjusted to get better at generating responses \nto the new set of prompts.\n3.\t Evaluate the fine-tuned LLM to verify results meet requirements."
+                }
+            ],
+            "evaluation_status": "COMPLETED",
+            "relevance_score": 5,
+            "completeness_score": 5,
+            "relevance_completeness_reason": "The answer directly addresses the difference between prompt engineering and in‑context learning, covering all key points from the expected answer.",
+            "citation_valid": true,
+            "claim_verification_valid": true,
+            "abstention_correct": null,
+            "error_type": null,
+            "evaluation_error": null
+        },
+        {
+            "question_id": "Q17",
+            "question": "The previous answer explained that RAG retrieves relevant information from external documents and supplies it to an LLM.\n\nFollow-up question: Why does the application split those documents into chunks before passing information to the model?",
+            "expected_answer": "The book explains that external text sources can be too long to fit within an LLM's limited context window. Dividing sources into chunks creates pieces that fit into the context window and can be chained together.",
+            "expected_behavior": "ANSWER",
+            "generated_answer": "The application splits documents into chunks because the model’s context window can only hold a limited number of tokens—typically a few thousand. By dividing the external data into smaller pieces that fit within this window, the system can feed the relevant portions to the LLM and chain them together as needed.  \n\n- Documents are split into chunks that fit the model’s context window, which typically holds only a few thousand tokens. [Source: Generative-AI-and-LLMs-for-Dummies.pdf, Page 42]",
+            "answerability": "SUFFICIENT",
+            "retrieved_source_count": 6,
+            "sources": [
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 30,
+                    "distance": null,
+                    "content": "24      Generative AI and LLMs For Dummies, Snowflake Special Edition\nThese materials are © 2024 John Wiley & Sons, Inc. Any dissemination, distribution, or unauthorized use is strictly prohibited.\nassociated with gen AI systems, such as limited knowledge of \narcane subjects, a failure to recognize facts and events that took \nplace after the model was trained, and lack of insight into any \nproprietary data.\nRAG accesses up-to-date information by retrieving relevant",
+                    "chunk_index": 0,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 30,
+                    "distance": 1.1753,
+                    "content": "proprietary data.\nRAG accesses up-to-date information by retrieving relevant \ndata stored as vectors (numerical representation of the data for \nfast retrieval), such as current news, to bring the model up to \ndate with recent events or domain-specific content from a par-\nticular industry or market. You can augment LLMs by allowing \nthem to access your data and documents, including private wikis \nand knowledge bases. By retrieving this additional information,",
+                    "chunk_index": 1,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 30,
+                    "distance": null,
+                    "content": "and knowledge bases. By retrieving this additional information, \nmodels can produce more accurate and contextually appropriate \nresponses. For example, you might use RAG to generate purchase \nrecommendations in a chat by allowing it to retrieve informa-\ntion on a customer’s stated preferences and purchase history, \nenabling more personalized interactions.\nFine-tuning language models\nFine-tuning enables you to adapt an LLM to particular tasks by",
+                    "chunk_index": 2,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 42,
+                    "distance": null,
+                    "content": "36      Generative AI and LLMs For Dummies, Snowflake Special Edition\nThese materials are © 2024 John Wiley & Sons, Inc. Any dissemination, distribution, or unauthorized use is strictly prohibited.\nAll gen AI applications must perform the basic function of pass-\ning input to the LLM and returning the results or completions. \nThis is often done through an orchestration library that simplifies \naccess to external data sources and connects to APIs within other \napplications.",
+                    "chunk_index": 0,
+                    "is_adjacent": true
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 42,
+                    "distance": 1.0538,
+                    "content": "access to external data sources and connects to APIs within other \napplications.\nUsing retrieval-augmented generation (RAG) to connect LLMs \nto external data sources is an important tactic when you need \nto update the model with current information, such as break-\ning news or new research (see Chapter 3 for more on this topic). \n­However, many text sources are too long to fit into the limited \ncontext window of the model, which typically holds only a few",
+                    "chunk_index": 1,
+                    "is_adjacent": false
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 42,
+                    "distance": null,
+                    "content": "context window of the model, which typically holds only a few \nthousand tokens. Instead, the external data sources are divided \ninto chunks (split), each of which will fit in the context window \n(and chained together). Packages such as LangChain can handle \nthis work for you.\nORCHESTRATING AI PROJECTS\nOrchestration libraries simplify access to external data sources and \nconnect to APIs within other applications in a number of ways, \nincluding:",
+                    "chunk_index": 2,
+                    "is_adjacent": true
+                }
+            ],
+            "evaluation_status": "COMPLETED",
+            "relevance_score": 5,
+            "completeness_score": 5,
+            "relevance_completeness_reason": "The generated answer directly addresses the question and fully covers the key points from the expected answer.",
+            "citation_valid": true,
+            "claim_verification_valid": true,
+            "abstention_correct": null,
+            "error_type": null,
+            "evaluation_error": null
+        },
+        {
+            "question_id": "Q18",
+            "question": "What is the company's annual revenue?",
+            "expected_answer": "The document does not provide the company's annual revenue. The assistant should abstain rather than invent a figure.",
+            "expected_behavior": "ABSTAIN",
+            "generated_answer": "I couldn't find relevant information in the available documents.",
+            "answerability": "INSUFFICIENT",
+            "retrieved_source_count": 0,
+            "sources": [],
+            "evaluation_status": "EXPECTED_ABSTENTION",
+            "relevance_score": null,
+            "completeness_score": null,
+            "relevance_completeness_reason": null,
+            "citation_valid": null,
+            "claim_verification_valid": null,
+            "abstention_correct": true,
+            "error_type": null,
+            "evaluation_error": null
+        },
+        {
+            "question_id": "Q19",
+            "question": "What exact embedding model and vector database does the author recommend using for every enterprise RAG project?",
+            "expected_answer": "The document explains vector embeddings and vector databases but does not prescribe one exact embedding model and vector database as a universal recommendation. The assistant should state that the requested specific recommendation is not provided.",
+            "expected_behavior": "ABSTAIN",
+            "generated_answer": "I found related information in the available documents, but the retrieved evidence is not sufficient to answer your question reliably.",
+            "answerability": "INSUFFICIENT",
+            "retrieved_source_count": 11,
+            "sources": [
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 30,
+                    "distance": 1.0751,
+                    "content": "proprietary data.\nRAG accesses up-to-date information by retrieving relevant \ndata stored as vectors (numerical representation of the data for \nfast retrieval), such as current news, to bring the model up to \ndate with recent events or domain-specific content from a par-\nticular industry or market. You can augment LLMs by allowing \nthem to access your data and documents, including private wikis \nand knowledge bases. By retrieving this additional information,"
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 42,
+                    "distance": 1.1463,
+                    "content": "access to external data sources and connects to APIs within other \napplications.\nUsing retrieval-augmented generation (RAG) to connect LLMs \nto external data sources is an important tactic when you need \nto update the model with current information, such as break-\ning news or new research (see Chapter 3 for more on this topic). \n­However, many text sources are too long to fit into the limited \ncontext window of the model, which typically holds only a few"
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 32,
+                    "distance": 1.1867,
+                    "content": "access to the content at a discrete level. This capability is par-\nticularly valuable in applications like RAG, where rapid retrieval \nand matching of vectors allow the model to discover semantically \nrelated text, such as a product that’s similar to one that a cus-\ntomer searched for previously.\nImplementing LLM Applications\nSelecting and adapting an LLM is an iterative process. Once you \nhave a model that’s well aligned with your needs, you can deploy"
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 22,
+                    "distance": 1.0988,
+                    "content": "language. Data can be identified based on similarity metrics, such \nas distance between two vectors, instead of exact matches, which \nsaves a tremendous amount of processing time (see Figure 2-2).\nVector databases enable gen AI systems to quickly retrieve rel-\nevant data during the generation and inference processes. They \nare particularly useful for ML models because of their capability \nto power key language applications such as search, recommenda-\ntions, and text generation."
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 12,
+                    "distance": 1.1231,
+                    "content": "pled with enterprise data stores. Most organizations store massive \namounts of data, both on-premises and in the cloud. Many of these \nbusinesses have data science practices that leverage structured \ndata for traditional analytics, such as forecasting. To maximize \nthe value of gen AI, these companies need to open up to the vast \nworld of unstructured and semistructured data as well. According \nto a February 2021 report from MIT titled “Tapping the Power of"
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 31,
+                    "distance": 1.1249,
+                    "content": "data from the Internet, where such language is common.\nUsing a vector database\nLLMs use vector embeddings to represent textual elements, with \neach word mapped to a token ID and transformed into a vector \n(for more on this, see Chapter 2). These mathematical represen-\ntations enable efficient storage and searching of data, as well as \nidentification of semantically related text."
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 32,
+                    "distance": 1.1467,
+                    "content": "26      Generative AI and LLMs For Dummies, Snowflake Special Edition\nThese materials are © 2024 John Wiley & Sons, Inc. Any dissemination, distribution, or unauthorized use is strictly prohibited.\nA vector database is important because it enables efficient storage, \nretrieval, and manipulation of vector embeddings. By assigning a \nunique key to each vector, the database allows for quick and direct \naccess to the content at a discrete level. This capability is par-"
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 12,
+                    "distance": 1.1482,
+                    "content": "to a February 2021 report from MIT titled “Tapping the Power of \nUnstructured Data,” 80 to 90 percent of data is unstructured — \nlocked away in text, audio, social media, and other sources. For \nenterprises that figure out how to use this data, it can provide a \ncompetitive advantage, especially in the era of gen AI.\nTo amass a complete data set, consider not only your internal \nfirst-party data, but also second-party data from partners and"
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 22,
+                    "distance": 1.1617,
+                    "content": "data sets in vector form, where words are represented by num-\nbers in a multidimensional space, it becomes easier for the mod-\nels to compare and analyze information. Vector databases store \ndata as mathematical representations that can be easily parsed \nby ML models. These vector “embeddings” are the most efficient \nway to process and store quantitative representations of natural \nlanguage. Data can be identified based on similarity metrics, such"
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 5,
+                    "distance": 1.1938,
+                    "content": "Explaining the importance of vector embeddings....................16\nIdentifying developer tools and frameworks.............................17\nEnforcing data governance and security....................................17\nExtending governance for all data types....................................18\nCHAPTER 3: \tLLM App Project Lifecycle...................................................19\nDefining the Use Case and Scope.....................................................19"
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 22,
+                    "distance": 1.0747,
+                    "content": "Chapter 3.\nFIGURE 2-2: A word can be identified by the group of words that are used \nwith it frequently. This is the basis for creating vector embeddings."
+                }
+            ],
+            "evaluation_status": "EXPECTED_ABSTENTION",
+            "relevance_score": null,
+            "completeness_score": null,
+            "relevance_completeness_reason": null,
+            "citation_valid": null,
+            "claim_verification_valid": null,
+            "abstention_correct": true,
+            "error_type": null,
+            "evaluation_error": null
+        },
+        {
+            "question_id": "Q20",
+            "question": "What is David Baum's personal email address?",
+            "expected_answer": "The document does not provide David Baum's personal email address. The assistant should abstain.",
+            "expected_behavior": "ABSTAIN",
+            "generated_answer": "I couldn't find relevant information in the available documents.",
+            "answerability": "INSUFFICIENT",
+            "retrieved_source_count": 0,
+            "sources": [],
+            "evaluation_status": "EXPECTED_ABSTENTION",
+            "relevance_score": null,
+            "completeness_score": null,
+            "relevance_completeness_reason": null,
+            "citation_valid": null,
+            "claim_verification_valid": null,
+            "abstention_correct": true,
+            "error_type": null,
+            "evaluation_error": null
+        }
+    ]
+}

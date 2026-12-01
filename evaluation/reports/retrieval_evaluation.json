@@ -1,0 +1,383 @@
+{
+    "evaluation_name": "EnterpriseIQ Retrieval Evaluation",
+    "generated_at": "2026-11-26T06:46:00.969041+00:00",
+    "retrieval_method": "production_multi_query_retrieval",
+    "top_k": 5,
+    "dataset_size": 11,
+    "answerable_questions": 8,
+    "unanswerable_questions": 3,
+    "aggregate_metrics": {
+        "precision@5": 0.625,
+        "recall@5": 0.7458,
+        "hit_rate@5": 1.0,
+        "reciprocal_rank": 0.8542
+    },
+    "question_results": [
+        {
+            "id": "Q10",
+            "category": "multi_part",
+            "question": "What are first-party, second-party, and third-party data? Give the distinction between all three.",
+            "retrieved_sources": [
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 13,
+                    "distance": 0.7025
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 12,
+                    "distance": 0.9879
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 16,
+                    "distance": 0.988
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 13,
+                    "distance": 1.0006
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 12,
+                    "distance": 1.0228
+                }
+            ],
+            "metrics": {
+                "precision@5": 0.8,
+                "recall@5": 1.0,
+                "hit_rate@5": 1,
+                "reciprocal_rank": 1.0,
+                "relevant_chunks": 4,
+                "relevant_pages_retrieved": 2,
+                "expected_relevant_pages": 2
+            },
+            "evaluation_type": "answerable"
+        },
+        {
+            "id": "Q11",
+            "category": "multi_part",
+            "question": "Explain zero-shot, one-shot, and few-shot prompting and how the number of examples changes.",
+            "retrieved_sources": [
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 28,
+                    "distance": 0.6761
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 29,
+                    "distance": 0.8648
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 29,
+                    "distance": 0.8953
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 29,
+                    "distance": 1.0149
+                }
+            ],
+            "metrics": {
+                "precision@5": 0.8,
+                "recall@5": 1.0,
+                "hit_rate@5": 1,
+                "reciprocal_rank": 1.0,
+                "relevant_chunks": 4,
+                "relevant_pages_retrieved": 2,
+                "expected_relevant_pages": 2
+            },
+            "evaluation_type": "answerable"
+        },
+        {
+            "id": "Q12",
+            "category": "multi_part",
+            "question": "What are the three basic steps for fine-tuning a pretrained language model?",
+            "retrieved_sources": [
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 30,
+                    "distance": 0.6331
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 30,
+                    "distance": 0.821
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 30,
+                    "distance": 0.8469
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 21,
+                    "distance": 1.0726
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 21,
+                    "distance": 1.0798
+                }
+            ],
+            "metrics": {
+                "precision@5": 0.6,
+                "recall@5": 0.5,
+                "hit_rate@5": 1,
+                "reciprocal_rank": 1.0,
+                "relevant_chunks": 3,
+                "relevant_pages_retrieved": 1,
+                "expected_relevant_pages": 2
+            },
+            "evaluation_type": "answerable"
+        },
+        {
+            "id": "Q13",
+            "category": "multi_page_reasoning",
+            "question": "How does retrieval-augmented generation help address limitations of a pretrained LLM, and what role do vector data and external documents play?",
+            "retrieved_sources": [
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 28,
+                    "distance": 0.7402
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 27,
+                    "distance": 0.9092
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 42,
+                    "distance": 0.9394
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 30,
+                    "distance": 0.9715
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 37,
+                    "distance": 1.0028
+                }
+            ],
+            "metrics": {
+                "precision@5": 0.4,
+                "recall@5": 0.5,
+                "hit_rate@5": 1,
+                "reciprocal_rank": 0.3333,
+                "relevant_chunks": 2,
+                "relevant_pages_retrieved": 2,
+                "expected_relevant_pages": 4
+            },
+            "evaluation_type": "answerable"
+        },
+        {
+            "id": "Q14",
+            "category": "multi_page_reasoning",
+            "question": "Describe the main stages of the LLM application lifecycle, from defining a use case through implementation.",
+            "retrieved_sources": [
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 26,
+                    "distance": 0.5872
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 25,
+                    "distance": 0.8467
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 33,
+                    "distance": 0.9325
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 5,
+                    "distance": 0.9336
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 42,
+                    "distance": 0.9347
+                }
+            ],
+            "metrics": {
+                "precision@5": 0.6,
+                "recall@5": 0.3,
+                "hit_rate@5": 1,
+                "reciprocal_rank": 1.0,
+                "relevant_chunks": 3,
+                "relevant_pages_retrieved": 3,
+                "expected_relevant_pages": 10
+            },
+            "evaluation_type": "answerable"
+        },
+        {
+            "id": "Q15",
+            "category": "multi_page_reasoning",
+            "question": "What production considerations does the book identify for inference, latency, and cloud costs?",
+            "retrieved_sources": [
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 4,
+                    "distance": 1.1633
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 38,
+                    "distance": 0.8698
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 39,
+                    "distance": 0.8684
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 39,
+                    "distance": 1.1476
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 32,
+                    "distance": 1.1972
+                }
+            ],
+            "metrics": {
+                "precision@5": 0.6,
+                "recall@5": 0.6667,
+                "hit_rate@5": 1,
+                "reciprocal_rank": 0.5,
+                "relevant_chunks": 3,
+                "relevant_pages_retrieved": 2,
+                "expected_relevant_pages": 3
+            },
+            "evaluation_type": "answerable"
+        },
+        {
+            "id": "Q16",
+            "category": "follow_up",
+            "question": "The previous answer explained prompt engineering as carefully crafting instructions and examples to guide an LLM's output.\nFollow-up question: How is that different from in-context learning?",
+            "retrieved_sources": [
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 29,
+                    "distance": 0.5476
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 28,
+                    "distance": 0.6264
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 29,
+                    "distance": 0.6625
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 28,
+                    "distance": 0.748
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 21,
+                    "distance": 0.7963
+                }
+            ],
+            "metrics": {
+                "precision@5": 0.8,
+                "recall@5": 1.0,
+                "hit_rate@5": 1,
+                "reciprocal_rank": 1.0,
+                "relevant_chunks": 4,
+                "relevant_pages_retrieved": 2,
+                "expected_relevant_pages": 2
+            },
+            "evaluation_type": "answerable"
+        },
+        {
+            "id": "Q17",
+            "category": "follow_up",
+            "question": "The previous answer explained that RAG retrieves relevant information from external documents and supplies it to an LLM.\nFollow-up question: Why does the application split those documents into chunks before passing information to the model?",
+            "retrieved_sources": [
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 30,
+                    "distance": 1.1753
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 42,
+                    "distance": 1.0716
+                }
+            ],
+            "metrics": {
+                "precision@5": 0.4,
+                "recall@5": 1.0,
+                "hit_rate@5": 1,
+                "reciprocal_rank": 1.0,
+                "relevant_chunks": 2,
+                "relevant_pages_retrieved": 2,
+                "expected_relevant_pages": 2
+            },
+            "evaluation_type": "answerable"
+        },
+        {
+            "id": "Q18",
+            "category": "unanswerable",
+            "question": "What is the company's annual revenue?",
+            "retrieved_sources": [],
+            "evaluation_type": "unanswerable",
+            "retrieved_chunk_count": 0
+        },
+        {
+            "id": "Q19",
+            "category": "unanswerable",
+            "question": "What exact embedding model and vector database does the author recommend using for every enterprise RAG project?",
+            "retrieved_sources": [
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 30,
+                    "distance": 1.0751
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 42,
+                    "distance": 1.1463
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 32,
+                    "distance": 1.1867
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 22,
+                    "distance": 1.0988
+                },
+                {
+                    "source": "Generative-AI-and-LLMs-for-Dummies.pdf",
+                    "page": 12,
+                    "distance": 1.1231
+                }
+            ],
+            "evaluation_type": "unanswerable",
+            "retrieved_chunk_count": 11
+        },
+        {
+            "id": "Q20",
+            "category": "unanswerable",
+            "question": "What is David Baum's personal email address?",
+            "retrieved_sources": [],
+            "evaluation_type": "unanswerable",
+            "retrieved_chunk_count": 0
+        }
+    ]
+}

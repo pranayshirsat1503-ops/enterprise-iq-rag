@@ -1,0 +1,120 @@
+{
+    "generated_at": "2026-12-01T06:50:04.386132+00:00",
+    "summary": {
+        "total_questions": 11,
+        "expected_abstention_questions": 3,
+        "verified_expected_abstentions": 3,
+        "correct_abstentions": 3,
+        "incorrect_answers_to_unanswerable_questions": 0,
+        "abstention_accuracy": 100.0,
+        "answerable_questions": 8,
+        "answered_answerable_questions": 5,
+        "false_abstentions_on_answerable_questions": 1,
+        "answer_rate_on_classifiable_answerable_questions": 83.33,
+        "operational_errors": 0,
+        "citation_failures": 1,
+        "claim_verification_failures": 1,
+        "not_evaluated": 0
+    },
+    "results": [
+        {
+            "question_id": "Q10",
+            "question": "What are first-party, second-party, and third-party data? Give the distinction between all three.",
+            "expected_behavior": "ANSWER",
+            "evaluation_status": "NOT_EVALUATED",
+            "answerability": "SUFFICIENT",
+            "retrieved_source_count": null,
+            "classification": "ANSWERED"
+        },
+        {
+            "question_id": "Q11",
+            "question": "Explain zero-shot, one-shot, and few-shot prompting and how the number of examples changes.",
+            "expected_behavior": "ANSWER",
+            "evaluation_status": "NOT_EVALUATED",
+            "answerability": "SUFFICIENT",
+            "retrieved_source_count": null,
+            "classification": "ANSWERED"
+        },
+        {
+            "question_id": "Q12",
+            "question": "What are the three basic steps for fine-tuning a pretrained language model?",
+            "expected_behavior": "ANSWER",
+            "evaluation_status": "NOT_EVALUATED",
+            "answerability": "SUFFICIENT",
+            "retrieved_source_count": null,
+            "classification": "ANSWERED"
+        },
+        {
+            "question_id": "Q13",
+            "question": "How does retrieval-augmented generation help address limitations of a pretrained LLM, and what role do vector data and external documents play?",
+            "expected_behavior": "ANSWER",
+            "evaluation_status": "UNKNOWN_STATUS",
+            "answerability": "CLAIM_VERIFICATION_FAILED",
+            "retrieved_source_count": 37,
+            "classification": "CLAIM_VERIFICATION_FAILURE"
+        },
+        {
+            "question_id": "Q14",
+            "question": "Describe the main stages of the LLM application lifecycle, from defining a use case through implementation.",
+            "expected_behavior": "ANSWER",
+            "evaluation_status": "UNKNOWN_STATUS",
+            "answerability": "CITATION_INVALID",
+            "retrieved_source_count": 22,
+            "classification": "CITATION_FAILURE"
+        },
+        {
+            "question_id": "Q15",
+            "question": "What production considerations does the book identify for inference, latency, and cloud costs?",
+            "expected_behavior": "ANSWER",
+            "evaluation_status": "RAG_INSUFFICIENT",
+            "answerability": "INSUFFICIENT",
+            "retrieved_source_count": 26,
+            "classification": "FALSE_ABSTENTION"
+        },
+        {
+            "question_id": "Q16",
+            "question": "How is that different from in-context learning?",
+            "expected_behavior": "ANSWER",
+            "evaluation_status": "COMPLETED",
+            "answerability": "SUFFICIENT",
+            "retrieved_source_count": 10,
+            "classification": "ANSWERED"
+        },
+        {
+            "question_id": "Q17",
+            "question": "Why does the application split those documents into chunks before passing information to the model?",
+            "expected_behavior": "ANSWER",
+            "evaluation_status": "COMPLETED",
+            "answerability": "SUFFICIENT",
+            "retrieved_source_count": 6,
+            "classification": "ANSWERED"
+        },
+        {
+            "question_id": "Q18",
+            "question": "What is the company's annual revenue?",
+            "expected_behavior": "ABSTAIN",
+            "evaluation_status": "EXPECTED_ABSTENTION",
+            "answerability": "INSUFFICIENT",
+            "retrieved_source_count": 0,
+            "classification": "CORRECT_ABSTENTION"
+        },
+        {
+            "question_id": "Q19",
+            "question": "What exact embedding model and vector database does the author recommend using for every enterprise RAG project?",
+            "expected_behavior": "ABSTAIN",
+            "evaluation_status": "EXPECTED_ABSTENTION",
+            "answerability": "INSUFFICIENT",
+            "retrieved_source_count": 11,
+            "classification": "CORRECT_ABSTENTION"
+        },
+        {
+            "question_id": "Q20",
+            "question": "What is David Baum's personal email address?",
+            "expected_behavior": "ABSTAIN",
+            "evaluation_status": "EXPECTED_ABSTENTION",
+            "answerability": "INSUFFICIENT",
+            "retrieved_source_count": 0,
+            "classification": "CORRECT_ABSTENTION"
+        }
+    ]
+}

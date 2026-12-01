@@ -1,0 +1,56 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# FAISS indexes and backups
+vector_db/
+vector_db_*/
+vector_db_backup_*/
+
+# Uploaded documents and local registry
+data/uploads/
+data/document_registry.json
+
+# Logs
+*.log
+
+# IDE and editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local PDF test and reference documents
+/EnterpriseIQ_sample.pdf
+/Generative-AI-and-LLMs-for-Dummies.pdf
+/sample.pdf
+
+# Development backups
+*_before_*.py
+*_backup*.json
+*_before_*.json
+
+# Temporary evaluation files
+evaluation/reports/*backup*.json
+evaluation/reports/q14_test_report*.json
+tests/q14_only.json
+tests/evaluation_dataset_backup.json
